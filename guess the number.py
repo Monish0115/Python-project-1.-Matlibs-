@@ -2,7 +2,6 @@ import random
 
 print("Welcome to Guess the Number!")
 
-
 print("Enter difficulty number level")
 print("1. easy, 2. medium, 3.hard")
 
